@@ -1,19 +1,19 @@
 {
-    "version": "0.57.10",
+    "version": "0.57.12",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wriftai/cli/releases/download/v0.57.10/wriftai_Windows_x86_64.zip",
+            "url": "https://github.com/wriftai/cli/releases/download/v0.57.12/wriftai_Windows_x86_64.zip",
             "bin": [
                 "wriftai.exe"
             ],
-            "hash": "7717b145a44c68d9f5fa086a665ea1fa530373c62f970ec1e2b21c725fddbf53"
+            "hash": "5a7e43b62d33e7e16d051f5a19841c0dad022ea38167bcd27f02b4628009c9e5"
         },
         "arm64": {
-            "url": "https://github.com/wriftai/cli/releases/download/v0.57.10/wriftai_Windows_arm64.zip",
+            "url": "https://github.com/wriftai/cli/releases/download/v0.57.12/wriftai_Windows_arm64.zip",
             "bin": [
                 "wriftai.exe"
             ],
-            "hash": "f3aaa90acbb20810a992c94f64f0f1e285f7abc32dd1681d7b137cd80e8f2918"
+            "hash": "44d408c9fcad15b34af554859f97e2c298f815e5b1dcc41845aea3e4f3bb6123"
         }
     },
     "homepage": "https://github.com/wriftai/cli",
